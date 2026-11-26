@@ -4,7 +4,7 @@ Laravel 12 API untuk katalog media dan koleksi pengguna. Semua endpoint mengguna
 
 ## Menjalankan
 
-Dari folder `backend` (pada komputer ini PHP XAMPP tersedia di `C:\xampp\php\php.exe`):
+Dari folder `backend`, pastikan MySQL XAMPP hidup dan database `fliplay_db` tersedia di phpMyAdmin. Contoh perintah SQL untuk membuatnya: `CREATE DATABASE fliplay_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;`. Atur `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD` di `.env` sesuai pengaturan MySQL kamu. Pada komputer ini PHP XAMPP tersedia di `C:\xampp\php\php.exe`.
 
 ```powershell
 $php = 'C:\xampp\php\php.exe'
